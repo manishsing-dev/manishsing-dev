@@ -1,6 +1,6 @@
 <div align="center">
 
-  <a href="https://manish5476.github.io/manish5476/" target="_blank">
+  <a href="https://manishsing-dev.github.io/manishsing-dev/" target="_blank">
     <img
       src="./.github/assets/portfolio-preview.png"
       alt="Manish Singh — Live Interactive Portfolio UI Preview"
@@ -15,7 +15,7 @@
   </p>
 
   <p>
-    <a href="https://manish5476.github.io/manish5476/">
+    <a href="https://manishsing-dev.github.io/manishsing-dev/">
       <img src="https://img.shields.io/badge/Live_Portfolio-0F7A6D?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Live Portfolio" />
     </a>
     <a href="https://www.linkedin.com/in/manish-singh-345a2623b">
@@ -30,7 +30,7 @@
   </p>
 
   <p>
-    <sub>Click the preview above or <a href="https://manish5476.github.io/manish5476/">open the live hosted portfolio</a> to explore case studies, interactive themes, telemetry, and my résumé.</sub>
+    <sub>Click the preview above or <a href="https://manishsing-dev.github.io/manishsing-dev/">open the live hosted portfolio</a> to explore case studies, interactive themes, telemetry, and my résumé.</sub>
   </p>
 
 </div>
@@ -82,13 +82,13 @@
 ## GitHub Activity
 
 <div align="center">
-  <a href="https://manish5476.github.io/manish5476/">
+  <a href="https://manishsing-dev.github.io/manishsing-dev/">
     <img
       src="https://github-readme-stats.vercel.app/api?username=Manish5476&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0D1117"
       alt="Manish5476 GitHub Stats"
     />
   </a>
-  <a href="https://manish5476.github.io/manish5476/">
+  <a href="https://manishsing-dev.github.io/manishsing-dev/">
     <img
       src="https://github-readme-stats.vercel.app/api/top-langs/?username=Manish5476&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0D1117"
       alt="Most Used Languages"

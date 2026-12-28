@@ -20,8 +20,6 @@ jobs:
     env:
       VITE_SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
       VITE_SUPABASE_PUBLISHABLE_KEY: ${{ secrets.SUPABASE_PUBLISHABLE_KEY }}
-      VITE_BASE_PATH: ${{ vars.VITE_BASE_PATH || '/manish5476/' }}
-      SITE_URL: ${{ vars.SITE_URL || 'https://manish5476.github.io/manish5476' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -37,9 +35,20 @@ jobs:
       - run: npm ci
       - run: npm run test
       - run: npm run lint
+      - id: pages
+        uses: actions/configure-pages@v5
+      - name: Set build location from current Pages metadata
+        env:
+          PAGES_BASE_PATH: ${{ steps.pages.outputs.base_path }}
+          PAGES_BASE_URL: ${{ steps.pages.outputs.base_url }}
+        run: |
+          if [ -z "$PAGES_BASE_URL" ]; then
+            echo "::error::GitHub Pages did not provide its canonical URL."
+            exit 1
+          fi
+          printf 'VITE_BASE_PATH=%s/\nSITE_URL=%s\n' "${PAGES_BASE_PATH%/}" "${PAGES_BASE_URL%/}" >> "$GITHUB_ENV"
       - run: npm run build
       - run: cp dist/index.html dist/404.html
-      - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
